@@ -94,14 +94,13 @@ if (oSession.url.match(/(?:\.2ch\.net|\.bbspink\.com)\/test\/read/))
 ## 置き換え型
 備考:SCに接続、書き込みはnet、クロールしてるため反映に時間がかかる
  
------**インストール方法**-----
-Chrome Web Store から
-TagMan URL Changer っていう拡張をインストール。
+-----**インストール方法**-----  
+Chrome Web Store からTagMan URL Changer っていう拡張をインストール  
  
-右上にアイコンができるので右クリックしてオプション
-Searchてとこに `2ch\.net/(.*)\.dat$`
-Replaceてとこに `2ch.sc/.dat`
-Regexにチェックを入れてSave
+右上にアイコンができるので右クリックしてオプション  
+Searchてとこに `2ch\.net/(.*)\.dat$`  
+Replaceてとこに `2ch.sc/.dat`  
+Regexにチェックを入れてSave  
  
  
 
