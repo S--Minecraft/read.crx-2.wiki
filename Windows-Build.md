@@ -9,6 +9,10 @@ cd read.crx-2
 npm install
 bundle install
 
-bundle exec rake (エラーが出るが無視)
 bundle exec rake
 ```
+
+## rakeファイル修正関連参考
+
+[Haml文字コード](http://yuuxxxx.hatenablog.com/entry/2013/01/28/110728)
+[SCSS文字コード](http://blog.shg25.com/?p=97)
