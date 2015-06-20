@@ -30,13 +30,13 @@
 ***
 
 ## 串型
-備考:セキュリティ面が不安
-Wiki:[[http://prokusi.wiki.fc2.com/]]
+備考:セキュリティ面が不安  
+Wiki:[[http://prokusi.wiki.fc2.com/]]  
  
 ### コンパイル済み（Windowsで動作確認）
-
------**インストール方法**-----
-
+  
+-----**インストール方法**-----  
+  
 1. クシツールを落とす  
    2chapixy ◆Apixy9FSN2 x64 or x86、要Visual C++ 2012ランタイム (API/webスクレイピング)  
    [[http://www1.axfc.net/u/3438923?key=apixy]]　0.09α (※2015/03/27 22:47 更新)
@@ -50,10 +50,10 @@ Wiki:[[http://prokusi.wiki.fc2.com/]]
 6. SwitchySharpwをautoにする  
    ![](http://i.imgur.com/uS109Wr.png)
  
-
-### コンパイルする（Windowsで動作確認）
-串のセキュリティに不安がある人はソースからコンパイルするこれを使えばOK  
- 
+  
+### コンパイルする（Windowsで動作確認）  
+串のセキュリティに不安がある人はソースからコンパイルするこれを使えばOK    
+   
 2chproxy FiddlerCore + JSCript.Net(+C#) (Win7未満は要.NET) (webスクレイピング)  
 [[http://www1.axfc.net/u/3429464]]  
  
@@ -71,7 +71,7 @@ Wiki（[[http://prokusi.wiki.fc2.com/]]）参照
 　　 Linux(Ubuntu)の設定ファイルはC#のため、書き換えが難しい  
  
 -----**インストール方法**-----  
-
+  
 1. [[http://mukiyu.g.ribbon.to/]]  
 　 ここの「ローカルプロキシ（Fiddler）でhtmltodat的動作をさせてみるテスト」てのを導入  
 　 readme & history を見てFiddlerの設定までやる  
@@ -89,10 +89,9 @@ if (oSession.url.match(/(?:\.2ch\.net|\.bbspink\.com)\/test\/read/))
 5. そしてAuto Switch Mode にする。
  
  
-
 ***
 ## 置き換え型
-備考:SCに接続、書き込みはnet、クロールしてるため反映に時間がかかる
+備考:SCに接続、書き込みはnet、クロールしてるため反映に時間がかかる  
  
 -----**インストール方法**-----  
 Chrome Web Store からTagMan URL Changer っていう拡張をインストール  
@@ -103,15 +102,14 @@ Replaceてとこに `2ch.sc/.dat`
 Regexにチェックを入れてSave  
  
  
-
 ***
 ## 直読み型（参考）
-[[http://tmkk.undo.jp/]] にある2ch用のUserScript
-シンプルだしChrome上で見るからAdBlockで広告全カットできるのがgood
-ただ巡回できないので常用するには辛い
-でも`read.crxで開く`機能が死んだ今、2chスレに不意に遭遇した時用に
-とりあえず入れとくと便利だと思う
+[[http://tmkk.undo.jp/]] にある2ch用のUserScript  
+シンプルだしChrome上で見るからAdBlockで広告全カットできるのがgood  
+ただ巡回できないので常用するには辛い  
+でも`read.crxで開く`機能が死んだ今、2chスレに不意に遭遇した時用に  
+とりあえず入れとくと便利だと思う  
  
-
-## 元レス
+  
+## 元レス  
 [[元レス]]
