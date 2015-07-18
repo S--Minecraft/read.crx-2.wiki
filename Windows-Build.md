@@ -6,6 +6,8 @@ ImageMagickのPATHが`%SystemRoot%\system32`より前に来るようにする必
 MinGWが必要かもしれない
 
 ```
+freshclam
+
 git clone --recursive git://github.com/eru/read.crx-2.git
 
 cd read.crx-2
