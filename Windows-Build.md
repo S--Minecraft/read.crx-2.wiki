@@ -1,5 +1,7 @@
 npm, Bundler, ImageMagick のインストールが必要
 ImageMagickのPATHが`%SystemRoot%\system32`より前に来るようにする必要がある（`convert`コマンドが被っているため）
+環境変数`CHROME_LOCATION`にchrome.exeの場所を指定する必要あり
+環境変数`read.crx-2-id`にread.crxのデバッグ時のidを指定する必要があるかもしれない
 
 MinGWが必要かもしれない
 
