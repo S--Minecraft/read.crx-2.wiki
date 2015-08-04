@@ -1,0 +1,1 @@
+[[readcrx-2/wiki|https://github.com/readcrx-2/read.crx-2/wiki]]
